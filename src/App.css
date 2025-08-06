@@ -1,0 +1,38 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  width: 203.33px;
+  height: 381.33px;
+  margin: 1rem;
+  display: inline-block;
+  padding: 2em;
+  border-radius: 5%;
+  color: black;
+  background: linear-gradient(180deg,rgba(51, 155, 42, 1) 0%, rgba(87, 199, 141, 1) 50%, rgba(237, 83, 134, 1) 100%);
+  font-family: Pixelify Sans;
+}
+.numero{
+text-align: left;
+}
+
+
+.card:hover {
+  transform: scale(1.1);
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 10px 0 0  rgba(0, 0, 0, 0.507);
+}
+
+.read-the-docs {
+  color: #888;
+}
